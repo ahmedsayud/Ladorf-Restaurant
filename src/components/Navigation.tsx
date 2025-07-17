@@ -98,8 +98,8 @@ const Navigation = () => {
                 >
                   المنيو
                 </DropdownMenuItem>
-                <DropdownMenuItem onClick={() => setContactOpen(true)}>
-                  تواصل معنا
+                <DropdownMenuItem asChild>
+                  <Link to="/contact">تواصل معنا</Link>
                 </DropdownMenuItem>
               </DropdownMenuContent>
             </DropdownMenu>
